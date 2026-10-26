@@ -1,0 +1,77 @@
+[p GLOBOPT AUTOSTATIC IEEE_DBL IEEE_FLT PIC14 PICREGULAR PICMID ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 16F877A ]
+[d frameptr 0 ]
+"10 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"4 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul8_16.c
+[v __Umul8_16 _Umul8_16 `(ui  1 e 2 0 ]
+"6 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\pic\__eeprom.c
+[v ___eecpymem __eecpymem `(v  1 e 1 0 ]
+"39
+[v ___memcpyee __memcpyee `(v  1 e 1 0 ]
+"30 C:\Users\zeeha\MPLABXProjects\LED.X\main.c
+[v _start_delay start_delay `(v  1 e 1 0 ]
+"33
+[v _delay_done delay_done `(a  1 e 1 0 ]
+"50
+[v _main main `(v  1 e 1 0 ]
+"89
+[v _pattern1 pattern1 `(v  1 e 1 0 ]
+"107
+[v _pattern2 pattern2 `(v  1 e 1 0 ]
+"125
+[v _pattern3 pattern3 `(v  1 e 1 0 ]
+"133
+[v _pattern4 pattern4 `(v  1 e 1 0 ]
+"338 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8\pic\include\proc/pic16f877a.h
+[v _PORTD PORTD `VEuc  1 e 1 @8 ]
+"1373
+[v _TRISB TRISB `VEuc  1 e 1 @134 ]
+"1497
+[v _TRISD TRISD `VEuc  1 e 1 @136 ]
+"23 C:\Users\zeeha\MPLABXProjects\LED.X\main.c
+[v _i i `i  1 e 2 0 ]
+"24
+[v _flag flag `i  1 e 2 0 ]
+"25
+[v _key key `uc  1 e 1 0 ]
+"28
+[v _delay_counter delay_counter `VEui  1 e 2 0 ]
+"50
+[v _main main `(v  1 e 1 0 ]
+{
+"86
+} 0
+"133
+[v _pattern4 pattern4 `(v  1 e 1 0 ]
+{
+"138
+} 0
+"125
+[v _pattern3 pattern3 `(v  1 e 1 0 ]
+{
+"130
+} 0
+"107
+[v _pattern2 pattern2 `(v  1 e 1 0 ]
+{
+"122
+} 0
+"89
+[v _pattern1 pattern1 `(v  1 e 1 0 ]
+{
+"104
+} 0
+"30
+[v _start_delay start_delay `(v  1 e 1 0 ]
+{
+[v start_delay@ticks ticks `ui  1 p 2 0 ]
+"32
+} 0
+"33
+[v _delay_done delay_done `(a  1 e 1 0 ]
+{
+"39
+} 0

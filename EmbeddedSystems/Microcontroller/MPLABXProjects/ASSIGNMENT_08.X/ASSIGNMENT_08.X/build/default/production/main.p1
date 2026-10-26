@@ -1,0 +1,231 @@
+Version 4.0 HI-TECH Software Intermediate Code
+"2937 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8\pic\include\proc/pic16f877a.h
+[v _TRISB0 `Vb ~T0 @X0 0 e@1072 ]
+"48 ./ssd.h
+[v _init_ssd `(v ~T0 @X0 0 e? ]
+[p mainexit ]
+"2676 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8\pic\include\proc/pic16f877a.h
+[v _RB0 `Vb ~T0 @X0 0 e@48 ]
+"49 ./ssd.h
+[v _display_in_ssd `(v ~T0 @X0 0 ef1`i ]
+"52 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8\pic\include\proc/pic16f877a.h
+[; <" INDF equ 00h ;# ">
+"59
+[; <" TMR0 equ 01h ;# ">
+"66
+[; <" PCL equ 02h ;# ">
+"73
+[; <" STATUS equ 03h ;# ">
+"159
+[; <" FSR equ 04h ;# ">
+"166
+[; <" PORTA equ 05h ;# ">
+"216
+[; <" PORTB equ 06h ;# ">
+"278
+[; <" PORTC equ 07h ;# ">
+"340
+[; <" PORTD equ 08h ;# ">
+"402
+[; <" PORTE equ 09h ;# ">
+"434
+[; <" PCLATH equ 0Ah ;# ">
+"454
+[; <" INTCON equ 0Bh ;# ">
+"532
+[; <" PIR1 equ 0Ch ;# ">
+"594
+[; <" PIR2 equ 0Dh ;# ">
+"634
+[; <" TMR1 equ 0Eh ;# ">
+"641
+[; <" TMR1L equ 0Eh ;# ">
+"648
+[; <" TMR1H equ 0Fh ;# ">
+"655
+[; <" T1CON equ 010h ;# ">
+"730
+[; <" TMR2 equ 011h ;# ">
+"737
+[; <" T2CON equ 012h ;# ">
+"808
+[; <" SSPBUF equ 013h ;# ">
+"815
+[; <" SSPCON equ 014h ;# ">
+"885
+[; <" CCPR1 equ 015h ;# ">
+"892
+[; <" CCPR1L equ 015h ;# ">
+"899
+[; <" CCPR1H equ 016h ;# ">
+"906
+[; <" CCP1CON equ 017h ;# ">
+"964
+[; <" RCSTA equ 018h ;# ">
+"1059
+[; <" TXREG equ 019h ;# ">
+"1066
+[; <" RCREG equ 01Ah ;# ">
+"1073
+[; <" CCPR2 equ 01Bh ;# ">
+"1080
+[; <" CCPR2L equ 01Bh ;# ">
+"1087
+[; <" CCPR2H equ 01Ch ;# ">
+"1094
+[; <" CCP2CON equ 01Dh ;# ">
+"1152
+[; <" ADRESH equ 01Eh ;# ">
+"1159
+[; <" ADCON0 equ 01Fh ;# ">
+"1255
+[; <" OPTION_REG equ 081h ;# ">
+"1325
+[; <" TRISA equ 085h ;# ">
+"1375
+[; <" TRISB equ 086h ;# ">
+"1437
+[; <" TRISC equ 087h ;# ">
+"1499
+[; <" TRISD equ 088h ;# ">
+"1561
+[; <" TRISE equ 089h ;# ">
+"1618
+[; <" PIE1 equ 08Ch ;# ">
+"1680
+[; <" PIE2 equ 08Dh ;# ">
+"1720
+[; <" PCON equ 08Eh ;# ">
+"1754
+[; <" SSPCON2 equ 091h ;# ">
+"1816
+[; <" PR2 equ 092h ;# ">
+"1823
+[; <" SSPADD equ 093h ;# ">
+"1830
+[; <" SSPSTAT equ 094h ;# ">
+"1999
+[; <" TXSTA equ 098h ;# ">
+"2080
+[; <" SPBRG equ 099h ;# ">
+"2087
+[; <" CMCON equ 09Ch ;# ">
+"2157
+[; <" CVRCON equ 09Dh ;# ">
+"2222
+[; <" ADRESL equ 09Eh ;# ">
+"2229
+[; <" ADCON1 equ 09Fh ;# ">
+"2288
+[; <" EEDATA equ 010Ch ;# ">
+"2295
+[; <" EEADR equ 010Dh ;# ">
+"2302
+[; <" EEDATH equ 010Eh ;# ">
+"2309
+[; <" EEADRH equ 010Fh ;# ">
+"2316
+[; <" EECON1 equ 018Ch ;# ">
+"2361
+[; <" EECON2 equ 018Dh ;# ">
+"44 ./ssd.h
+[v _values `uc ~T0 @X0 -> 10 `i s ]
+[i _values
+:U ..
+-> -> 63 `i `uc
+-> -> 6 `i `uc
+-> -> 91 `i `uc
+-> -> 79 `i `uc
+-> -> 102 `i `uc
+-> -> 109 `i `uc
+-> -> 125 `i `uc
+-> -> 7 `i `uc
+-> -> 127 `i `uc
+-> -> 111 `i `uc
+..
+]
+"45
+[v _ssd_ctrl_values `uc ~T0 @X0 -> 4 `i s ]
+[i _ssd_ctrl_values
+:U ..
+-> -> 4 `i `uc
+-> -> 8 `i `uc
+-> -> 16 `i `uc
+-> -> 32 `i `uc
+..
+]
+"13 main.c
+[p x WDTE  =  OFF ]
+"15
+[v _init_config `(v ~T0 @X0 1 sf ]
+{
+[e :U _init_config ]
+[f ]
+"17
+[e = _TRISB0 -> -> 1 `i `b ]
+"18
+[e ( _init_ssd ..  ]
+"19
+[e :UE 99 ]
+}
+[v $root$_main `(v ~T0 @X0 0 e ]
+"21
+[v _main `(v ~T0 @X0 1 ef ]
+{
+[e :U _main ]
+[f ]
+"23
+[e ( _init_config ..  ]
+"25
+[v _cnt `ui ~T0 @X0 1 a ]
+[e = _cnt -> -> 0 `i `ui ]
+"26
+[v _delay `ui ~T0 @X0 1 a ]
+[e = _delay -> -> 0 `i `ui ]
+"28
+[e :U 102 ]
+{
+"30
+[e $ ! == -> _RB0 `i -> 0 `i 104  ]
+{
+"31
+[e ++ _delay -> -> 1 `i `ui ]
+"32
+}
+[e $U 105  ]
+"34
+[e :U 104 ]
+[e $ ! > _delay -> -> 200 `i `ui 106  ]
+{
+"35
+[e = _cnt -> -> 0 `i `ui ]
+"36
+[e = _delay -> -> 0 `i `ui ]
+"37
+}
+[e $U 107  ]
+"38
+[e :U 106 ]
+[e $ ! > _delay -> -> 0 `i `ui 108  ]
+{
+"39
+[e ++ _cnt -> -> 1 `i `ui ]
+"40
+[e = _delay -> -> 0 `i `ui ]
+"41
+}
+[e :U 108 ]
+[e :U 107 ]
+[e :U 105 ]
+"44
+[e ( _display_in_ssd (1 -> _cnt `i ]
+"46
+}
+[e :U 101 ]
+[e $U 102  ]
+[e :U 103 ]
+"48
+[e $UE 100  ]
+"49
+[e :UE 100 ]
+}

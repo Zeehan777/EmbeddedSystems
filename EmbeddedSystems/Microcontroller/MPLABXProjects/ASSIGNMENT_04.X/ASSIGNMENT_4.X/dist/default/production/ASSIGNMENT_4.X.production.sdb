@@ -1,0 +1,82 @@
+[p GLOBOPT AUTOSTATIC IEEE_DBL IEEE_FLT PIC14 PICREGULAR PICMID ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 16F877A ]
+[d frameptr 0 ]
+"5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+[v ___awmod __awmod `(i  1 e 2 0 ]
+"10 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"4 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul8_16.c
+[v __Umul8_16 _Umul8_16 `(ui  1 e 2 0 ]
+"6 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\pic\__eeprom.c
+[v ___eecpymem __eecpymem `(v  1 e 1 0 ]
+"39
+[v ___memcpyee __memcpyee `(v  1 e 1 0 ]
+"18 C:\Users\zeeha\MPLABXProjects\ASSIGNMENT_04.X\ASSIGNMENT_4.X\main.c
+[v _init_config init_config `(v  1 s 1 init_config ]
+"34
+[v _main main `(v  1 e 1 0 ]
+"5 C:\Users\zeeha\MPLABXProjects\ASSIGNMENT_04.X\ASSIGNMENT_4.X\pwm_timer_based_isr.c
+[v _isr isr `II(v  1 e 1 0 ]
+"3 C:\Users\zeeha\MPLABXProjects\ASSIGNMENT_04.X\ASSIGNMENT_4.X\timers.c
+[v _init_timer1 init_timer1 `(v  1 e 1 0 ]
+"338 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8\pic\include\proc/pic16f877a.h
+[v _PORTD PORTD `VEuc  1 e 1 @8 ]
+"632
+[v _TMR1 TMR1 `VEus  1 e 2 @14 ]
+"1497
+[v _TRISD TRISD `VEuc  1 e 1 @136 ]
+"2571
+[v _GIE GIE `VEb  1 e 0 @95 ]
+"2601
+[v _INTE INTE `VEb  1 e 0 @92 ]
+"2607
+[v _INTF INTF `VEb  1 e 0 @89 ]
+"2631
+[v _PEIE PEIE `VEb  1 e 0 @94 ]
+"2751
+[v _RD0 RD0 `VEb  1 e 0 @64 ]
+"2880
+[v _TMR0IE TMR0IE `VEb  1 e 0 @93 ]
+"2892
+[v _TMR1IF TMR1IF `VEb  1 e 0 @96 ]
+"2895
+[v _TMR1ON TMR1ON `VEb  1 e 0 @128 ]
+"2937
+[v _TRISB0 TRISB0 `VEb  1 e 0 @1072 ]
+"34 C:\Users\zeeha\MPLABXProjects\ASSIGNMENT_04.X\ASSIGNMENT_4.X\main.c
+[v _main main `(v  1 e 1 0 ]
+{
+"42
+} 0
+"18
+[v _init_config init_config `(v  1 s 1 init_config ]
+{
+"32
+} 0
+"3 C:\Users\zeeha\MPLABXProjects\ASSIGNMENT_04.X\ASSIGNMENT_4.X\timers.c
+[v _init_timer1 init_timer1 `(v  1 e 1 0 ]
+{
+"7
+} 0
+"5 C:\Users\zeeha\MPLABXProjects\ASSIGNMENT_04.X\ASSIGNMENT_4.X\pwm_timer_based_isr.c
+[v _isr isr `II(v  1 e 1 0 ]
+{
+"7
+[v isr@prog_cycle prog_cycle `i  1 s 2 prog_cycle ]
+"8
+[v isr@flag flag `uc  1 s 1 flag ]
+"55
+} 0
+"5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+[v ___awmod __awmod `(i  1 e 2 0 ]
+{
+"10
+[v ___awmod@sign sign `uc  1 a 1 5 ]
+[v ___awmod@counter counter `uc  1 a 1 4 ]
+"5
+[v ___awmod@divisor divisor `i  1 p 2 0 ]
+[v ___awmod@dividend dividend `i  1 p 2 2 ]
+"34
+} 0

@@ -1,0 +1,57 @@
+[p GLOBOPT AUTOSTATIC IEEE_DBL IEEE_FLT PIC14 PICREGULAR PICMID ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 16F877A ]
+[d frameptr 0 ]
+"10 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"4 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul8_16.c
+[v __Umul8_16 _Umul8_16 `(ui  1 e 2 0 ]
+"6 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\pic\__eeprom.c
+[v ___eecpymem __eecpymem `(v  1 e 1 0 ]
+"39
+[v ___memcpyee __memcpyee `(v  1 e 1 0 ]
+"14 C:\Users\zeeha\MPLABXProjects\SSD Drivers.X\main.c
+[v _init_config init_config `(v  1 s 1 init_config ]
+"18
+[v _main main `(v  1 e 1 0 ]
+"12 C:\Users\zeeha\MPLABXProjects\SSD Drivers.X\ssd.c
+[v _init_ssd init_ssd `(v  1 e 1 0 ]
+"24
+[v _display display `(v  1 e 1 0 ]
+"164 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8\pic\include\proc/pic16f877a.h
+[v _PORTA PORTA `VEuc  1 e 1 @5 ]
+"338
+[v _PORTD PORTD `VEuc  1 e 1 @8 ]
+"1323
+[v _TRISA TRISA `VEuc  1 e 1 @133 ]
+"1497
+[v _TRISD TRISD `VEuc  1 e 1 @136 ]
+"18 C:\Users\zeeha\MPLABXProjects\SSD Drivers.X\main.c
+[v _main main `(v  1 e 1 0 ]
+{
+"19
+[v main@ssd ssd `[4]uc  1 a 4 10 ]
+"34
+} 0
+"14
+[v _init_config init_config `(v  1 s 1 init_config ]
+{
+"16
+} 0
+"12 C:\Users\zeeha\MPLABXProjects\SSD Drivers.X\ssd.c
+[v _init_ssd init_ssd `(v  1 e 1 0 ]
+{
+"22
+} 0
+"24
+[v _display display `(v  1 e 1 0 ]
+{
+"33
+[v display@wait wait `ul  1 a 4 5 ]
+"26
+[v display@digit digit `uc  1 a 1 9 ]
+"24
+[v display@data data `*.30uc  1 p 1 0 ]
+"35
+} 0

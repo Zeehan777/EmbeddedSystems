@@ -1,0 +1,78 @@
+[p GLOBOPT AUTOSTATIC IEEE_DBL IEEE_FLT PIC14 PICREGULAR PICMID ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 16F877A ]
+[d frameptr 0 ]
+"10 C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"4 C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\Umul8_16.c
+[v __Umul8_16 _Umul8_16 `(ui  1 e 2 0 ]
+"6 C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\pic\__eeprom.c
+[v ___eecpymem __eecpymem `(v  1 e 1 0 ]
+"39
+[v ___memcpyee __memcpyee `(v  1 e 1 0 ]
+"4 C:\Users\Emertxe\Desktop\MC template codes\uploaded codes\06-ClockIO-Sources\PWM-BitBanged.X\digital_keypad.c
+[v _init_digital_keypad init_digital_keypad `(v  1 e 1 0 ]
+"10
+[v _read_digital_keypad read_digital_keypad `(uc  1 e 1 0 ]
+"13 C:\Users\Emertxe\Desktop\MC template codes\uploaded codes\06-ClockIO-Sources\PWM-BitBanged.X\main.c
+[v _software_pwm software_pwm `(v  1 e 1 0 ]
+"56
+[v _init_config init_config `(v  1 s 1 init_config ]
+"63
+[v _main main `(v  1 e 1 0 ]
+"216 C:\Program Files (x86)\Microchip\xc8\v2.10\pic\include\pic16f877a.h
+[v _PORTB PORTB `VEuc  1 e 1 @6 ]
+"340
+[v _PORTD PORTD `VEuc  1 e 1 @8 ]
+"1375
+[v _TRISB TRISB `VEuc  1 e 1 @134 ]
+"1499
+[v _TRISD TRISD `VEuc  1 e 1 @136 ]
+"2749
+[v _RD0 RD0 `VEb  1 e 0 @64 ]
+"63 C:\Users\Emertxe\Desktop\MC template codes\uploaded codes\06-ClockIO-Sources\PWM-BitBanged.X\main.c
+[v _main main `(v  1 e 1 0 ]
+{
+"73
+[v main@i i `i  1 a 2 3 ]
+"64
+[v main@key key `uc  1 a 1 5 ]
+"76
+} 0
+"13
+[v _software_pwm software_pwm `(v  1 e 1 0 ]
+{
+[v software_pwm@key key `uc  1 a 1 wreg ]
+[v software_pwm@key key `uc  1 a 1 wreg ]
+"15
+[v software_pwm@duty_cycle duty_cycle `uc  1 s 1 duty_cycle ]
+"16
+[v software_pwm@loop_counter loop_counter `uc  1 s 1 loop_counter ]
+"17
+[v software_pwm@wait wait `ui  1 s 2 wait ]
+"19
+[v software_pwm@key key `uc  1 a 1 1 ]
+"54
+} 0
+"10 C:\Users\Emertxe\Desktop\MC template codes\uploaded codes\06-ClockIO-Sources\PWM-BitBanged.X\digital_keypad.c
+[v _read_digital_keypad read_digital_keypad `(uc  1 e 1 0 ]
+{
+[v read_digital_keypad@mode mode `uc  1 a 1 wreg ]
+[v read_digital_keypad@mode mode `uc  1 a 1 wreg ]
+"12
+[v read_digital_keypad@once once `uc  1 s 1 once ]
+"14
+[v read_digital_keypad@mode mode `uc  1 a 1 1 ]
+"33
+} 0
+"56 C:\Users\Emertxe\Desktop\MC template codes\uploaded codes\06-ClockIO-Sources\PWM-BitBanged.X\main.c
+[v _init_config init_config `(v  1 s 1 init_config ]
+{
+"61
+} 0
+"4 C:\Users\Emertxe\Desktop\MC template codes\uploaded codes\06-ClockIO-Sources\PWM-BitBanged.X\digital_keypad.c
+[v _init_digital_keypad init_digital_keypad `(v  1 e 1 0 ]
+{
+"8
+} 0

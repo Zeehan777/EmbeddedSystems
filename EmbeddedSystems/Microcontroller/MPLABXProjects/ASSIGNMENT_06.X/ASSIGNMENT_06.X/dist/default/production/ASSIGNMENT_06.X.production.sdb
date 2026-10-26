@@ -1,0 +1,105 @@
+[p GLOBOPT AUTOSTATIC IEEE_DBL IEEE_FLT PIC14 PICREGULAR PICMID ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 16F877A ]
+[d frameptr 0 ]
+"3 C:\Users\zeeha\MPLABXProjects\ASSIGNMENT_06.X\ASSIGNMENT_06.X\adc.c
+[v _init_adc init_adc `(v  1 e 1 0 ]
+"9
+[v _read_adc read_adc `(ui  1 e 2 0 ]
+"5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+"10 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"4 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul8_16.c
+[v __Umul8_16 _Umul8_16 `(ui  1 e 2 0 ]
+"6 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\pic\__eeprom.c
+[v ___eecpymem __eecpymem `(v  1 e 1 0 ]
+"39
+[v ___memcpyee __memcpyee `(v  1 e 1 0 ]
+"14 C:\Users\zeeha\MPLABXProjects\ASSIGNMENT_06.X\ASSIGNMENT_06.X\main.c
+[v _init_config init_config `(v  1 e 1 0 ]
+"25
+[v _main main `(v  1 e 1 0 ]
+"6 C:\Users\zeeha\MPLABXProjects\ASSIGNMENT_06.X\ASSIGNMENT_06.X\timer.c
+[v _init_timer0 init_timer0 `(v  1 e 1 0 ]
+"15
+[v _isr isr `II(v  1 e 1 0 ]
+"59 C:/Users/zeeha/.mchp_packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc/pic16f877a.h
+[v _TMR0 TMR0 `VEuc  1 e 1 @1 ]
+"1152
+[v _ADRESH ADRESH `VEuc  1 e 1 @30 ]
+"1159
+[v _ADCON0 ADCON0 `VEuc  1 e 1 @31 ]
+"1255
+[v _OPTION_REG OPTION_REG `VEuc  1 e 1 @129 ]
+"2222
+[v _ADRESL ADRESL `VEuc  1 e 1 @158 ]
+"2229
+[v _ADCON1 ADCON1 `VEuc  1 e 1 @159 ]
+"2569
+[v _GIE GIE `VEb  1 e 0 @95 ]
+"2578
+[v _GO_nDONE GO_nDONE `VEb  1 e 0 @250 ]
+"2749
+[v _RD0 RD0 `VEb  1 e 0 @64 ]
+"2878
+[v _TMR0IE TMR0IE `VEb  1 e 0 @93 ]
+"2881
+[v _TMR0IF TMR0IF `VEb  1 e 0 @90 ]
+"2917
+[v _TRISA0 TRISA0 `VEb  1 e 0 @1064 ]
+"2983
+[v _TRISD0 TRISD0 `VEb  1 e 0 @1088 ]
+"3 C:\Users\zeeha\MPLABXProjects\ASSIGNMENT_06.X\ASSIGNMENT_06.X\timer.c
+[v _duty duty `uc  1 e 1 0 ]
+"4
+[v _pwm_count pwm_count `uc  1 e 1 0 ]
+"25 C:\Users\zeeha\MPLABXProjects\ASSIGNMENT_06.X\ASSIGNMENT_06.X\main.c
+[v _main main `(v  1 e 1 0 ]
+{
+"36
+[v main@new_duty new_duty `uc  1 a 1 3 ]
+"27
+[v main@adc_val adc_val `ui  1 a 2 0 ]
+"28
+[v main@prev_duty prev_duty `uc  1 a 1 2 ]
+"44
+} 0
+"9 C:\Users\zeeha\MPLABXProjects\ASSIGNMENT_06.X\ASSIGNMENT_06.X\adc.c
+[v _read_adc read_adc `(ui  1 e 2 0 ]
+{
+"15
+} 0
+"14 C:\Users\zeeha\MPLABXProjects\ASSIGNMENT_06.X\ASSIGNMENT_06.X\main.c
+[v _init_config init_config `(v  1 e 1 0 ]
+{
+"23
+} 0
+"6 C:\Users\zeeha\MPLABXProjects\ASSIGNMENT_06.X\ASSIGNMENT_06.X\timer.c
+[v _init_timer0 init_timer0 `(v  1 e 1 0 ]
+{
+"13
+} 0
+"3 C:\Users\zeeha\MPLABXProjects\ASSIGNMENT_06.X\ASSIGNMENT_06.X\adc.c
+[v _init_adc init_adc `(v  1 e 1 0 ]
+{
+"7
+} 0
+"5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+{
+"10
+[v ___lwdiv@quotient quotient `ui  1 a 2 6 ]
+"11
+[v ___lwdiv@counter counter `uc  1 a 1 8 ]
+"5
+[v ___lwdiv@divisor divisor `ui  1 p 2 2 ]
+[v ___lwdiv@dividend dividend `ui  1 p 2 4 ]
+"30
+} 0
+"15 C:\Users\zeeha\MPLABXProjects\ASSIGNMENT_06.X\ASSIGNMENT_06.X\timer.c
+[v _isr isr `II(v  1 e 1 0 ]
+{
+"31
+} 0

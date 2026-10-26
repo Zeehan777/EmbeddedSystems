@@ -1,0 +1,222 @@
+Version 4.0 HI-TECH Software Intermediate Code
+"1323 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8\pic\include\proc/pic16f877a.h
+[v _TRISA `Vuc ~T0 @X0 0 e@133 ]
+"1497
+[v _TRISD `Vuc ~T0 @X0 0 e@136 ]
+"164
+[v _PORTA `Vuc ~T0 @X0 0 e@5 ]
+"338
+[v _PORTD `Vuc ~T0 @X0 0 e@8 ]
+"52 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8\pic\include\proc/pic16f877a.h
+[; <" INDF equ 00h ;# ">
+"59
+[; <" TMR0 equ 01h ;# ">
+"66
+[; <" PCL equ 02h ;# ">
+"73
+[; <" STATUS equ 03h ;# ">
+"159
+[; <" FSR equ 04h ;# ">
+"166
+[; <" PORTA equ 05h ;# ">
+"216
+[; <" PORTB equ 06h ;# ">
+"278
+[; <" PORTC equ 07h ;# ">
+"340
+[; <" PORTD equ 08h ;# ">
+"402
+[; <" PORTE equ 09h ;# ">
+"434
+[; <" PCLATH equ 0Ah ;# ">
+"454
+[; <" INTCON equ 0Bh ;# ">
+"532
+[; <" PIR1 equ 0Ch ;# ">
+"594
+[; <" PIR2 equ 0Dh ;# ">
+"634
+[; <" TMR1 equ 0Eh ;# ">
+"641
+[; <" TMR1L equ 0Eh ;# ">
+"648
+[; <" TMR1H equ 0Fh ;# ">
+"655
+[; <" T1CON equ 010h ;# ">
+"730
+[; <" TMR2 equ 011h ;# ">
+"737
+[; <" T2CON equ 012h ;# ">
+"808
+[; <" SSPBUF equ 013h ;# ">
+"815
+[; <" SSPCON equ 014h ;# ">
+"885
+[; <" CCPR1 equ 015h ;# ">
+"892
+[; <" CCPR1L equ 015h ;# ">
+"899
+[; <" CCPR1H equ 016h ;# ">
+"906
+[; <" CCP1CON equ 017h ;# ">
+"964
+[; <" RCSTA equ 018h ;# ">
+"1059
+[; <" TXREG equ 019h ;# ">
+"1066
+[; <" RCREG equ 01Ah ;# ">
+"1073
+[; <" CCPR2 equ 01Bh ;# ">
+"1080
+[; <" CCPR2L equ 01Bh ;# ">
+"1087
+[; <" CCPR2H equ 01Ch ;# ">
+"1094
+[; <" CCP2CON equ 01Dh ;# ">
+"1152
+[; <" ADRESH equ 01Eh ;# ">
+"1159
+[; <" ADCON0 equ 01Fh ;# ">
+"1255
+[; <" OPTION_REG equ 081h ;# ">
+"1325
+[; <" TRISA equ 085h ;# ">
+"1375
+[; <" TRISB equ 086h ;# ">
+"1437
+[; <" TRISC equ 087h ;# ">
+"1499
+[; <" TRISD equ 088h ;# ">
+"1561
+[; <" TRISE equ 089h ;# ">
+"1618
+[; <" PIE1 equ 08Ch ;# ">
+"1680
+[; <" PIE2 equ 08Dh ;# ">
+"1720
+[; <" PCON equ 08Eh ;# ">
+"1754
+[; <" SSPCON2 equ 091h ;# ">
+"1816
+[; <" PR2 equ 092h ;# ">
+"1823
+[; <" SSPADD equ 093h ;# ">
+"1830
+[; <" SSPSTAT equ 094h ;# ">
+"1999
+[; <" TXSTA equ 098h ;# ">
+"2080
+[; <" SPBRG equ 099h ;# ">
+"2087
+[; <" CMCON equ 09Ch ;# ">
+"2157
+[; <" CVRCON equ 09Dh ;# ">
+"2222
+[; <" ADRESL equ 09Eh ;# ">
+"2229
+[; <" ADCON1 equ 09Fh ;# ">
+"2288
+[; <" EEDATA equ 010Ch ;# ">
+"2295
+[; <" EEADR equ 010Dh ;# ">
+"2302
+[; <" EEDATH equ 010Eh ;# ">
+"2309
+[; <" EEADRH equ 010Fh ;# ">
+"2316
+[; <" EECON1 equ 018Ch ;# ">
+"2361
+[; <" EECON2 equ 018Dh ;# ">
+"44 ./ssd.h
+[v _values `uc ~T0 @X0 -> 10 `i s ]
+[i _values
+:U ..
+-> -> 63 `i `uc
+-> -> 6 `i `uc
+-> -> 91 `i `uc
+-> -> 79 `i `uc
+-> -> 102 `i `uc
+-> -> 109 `i `uc
+-> -> 125 `i `uc
+-> -> 7 `i `uc
+-> -> 127 `i `uc
+-> -> 111 `i `uc
+..
+]
+"45
+[v _ssd_ctrl_values `uc ~T0 @X0 -> 4 `i s ]
+[i _ssd_ctrl_values
+:U ..
+-> -> 4 `i `uc
+-> -> 8 `i `uc
+-> -> 16 `i `uc
+-> -> 32 `i `uc
+..
+]
+"12 ssd.c
+[p x WDTE  =  OFF ]
+"17
+[v _init_ssd `(v ~T0 @X0 1 ef ]
+{
+[e :U _init_ssd ]
+[f ]
+"20
+[e = _TRISA -> & -> _TRISD `i -> 3 `i `uc ]
+"21
+[e = _PORTA -> & -> _PORTA `i -> 3 `i `uc ]
+"24
+[e = _TRISD -> -> 0 `i `uc ]
+"27
+[e = _PORTD -> -> 0 `i `uc ]
+"29
+[e :UE 99 ]
+}
+"32
+[v _display_in_ssd `(v ~T0 @X0 1 ef1`i ]
+{
+[e :U _display_in_ssd ]
+[v _data `i ~T0 @X0 1 r1 ]
+[f ]
+[v F1016 `i ~T0 @X0 -> 4 `i s ]
+[i F1016
+:U ..
+"34
+-> 1000 `i
+-> 100 `i
+-> 10 `i
+-> 1 `i
+..
+]
+[v _divisors `i ~T0 @X0 -> 4 `i a ]
+[e = _divisors F1016 ]
+"36
+{
+[v _i `ui ~T0 @X0 1 a ]
+[e = _i -> -> 0 `i `ui ]
+[e $ < _i -> -> 4 `i `ui 101  ]
+[e $U 102  ]
+[e :U 101 ]
+{
+"39
+[e = _PORTA -> *U + &U _ssd_ctrl_values * -> _i `ux -> -> # *U &U _ssd_ctrl_values `ui `ux `uc ]
+"40
+[e = _PORTD -> *U + &U _values * -> -> % / _data *U + &U _divisors * -> _i `ux -> -> # *U &U _divisors `ui `ux -> 10 `i `ui `ux -> -> # *U &U _values `ui `ux `uc ]
+"42
+{
+[v _delay `ul ~T0 @X0 1 a ]
+[e = _delay -> -> -> 400 `i `l `ul ]
+[e $U 107  ]
+[e :U 104 ]
+[e :U 107 ]
+[e $ != -- _delay -> -> -> 1 `i `l `ul -> -> -> 0 `i `l `ul 104  ]
+[e :U 105 ]
+}
+"43
+}
+[e ++ _i -> -> 1 `i `ui ]
+[e $ < _i -> -> 4 `i `ui 101  ]
+[e :U 102 ]
+}
+"45
+[e :UE 100 ]
+}
